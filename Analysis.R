@@ -167,11 +167,11 @@ table <- species_overlap %>%
 
 taxa_colors <- c("Amphibians" = "#F3C300", 
                  "Plants" = "#875692", 
-                 "Mammals" = "#F38400", 
+                 "Mammals" = "#BE0032", 
                  "Fishes" = "#0067A5", 
-                 "Birds" = "#BE0032",
-                 "Invertebrates" = "#848482", 
-                 "Reptiles" = "#008856")
+                 "Birds" = "#008856",
+                 "Invertebrates" = "#F38400", 
+                 "Reptiles" = "#848482")
 
 
 # Darker versions of the same colors ^^^
@@ -219,8 +219,8 @@ perspecies_plot <- species_overlap %>%
   
   labs(
     # title = "Percentage of Critical Habitat in Protected Area by Taxa",
-    x = "Species",
-    y = "Critical Habitat Area Protected (%)", 
+    x = "Freshwater-Dependent Species at Risk with Designated Critical Habitat in Canada",
+    y = "Proportion of Critical Habitat Area Protected (%)", 
     fill = "Taxon", 
     color = "Taxon"
   ) +
@@ -265,8 +265,8 @@ perspeciesplot_commname <- species_overlap %>%
   
   labs(
     # title = "Percentage of Critical Habitat in Protected Area by Taxa",
-    x = "Species",
-    y = "Critical Habitat Area Protected (%)",
+    x = "Freshwater-Dependent Species at Risk with Designated Critical Habitat in Canada",
+    y = "Proportion of Critical Habitat Area Protected (%)", 
     fill = "Taxon", 
     color = "Taxon"
   ) +
@@ -274,7 +274,7 @@ perspeciesplot_commname <- species_overlap %>%
   theme_classic() +
   
   theme(
-    axis.text.y = element_text(size = 20, lineheight = 24),
+    axis.text.y = element_text(size = 18, lineheight = 24),
     axis.text.x = element_text(size = 23), 
     axis.title = element_text(size = 30),
     legend.title = element_text(size = 30),
@@ -328,7 +328,7 @@ taxon_overlap %>%
   labs(
     title = "Percentage of Critical Habitat in Protected Area by Taxa",
     x = "Taxonomic Group",
-    y = "Critical Habitat Area Protected (%)"
+    y = "Proportion of Critical Habitat Area Protected (%)"
   ) +
   
   scale_y_continuous(expand = expansion(mult = c(0, 0.15))) + #prevents clipping
@@ -366,7 +366,7 @@ pertaxa_plot <- species_overlap %>%
   labs(
     # title = "Distribution of Critical Habitat Protection by Taxa",
     x = "Taxonomic Group",
-    y = "Critical Habitat Area Protected (%)"
+    y = "Proportion of Critical Habitat Area Protected (%)"
   ) +
   
   theme_classic(base_size = 15) +
@@ -422,7 +422,7 @@ species_overlap_violinplot <- violin_plot_data %>%
   
   labs(
     x = "Taxonomic Group",
-    y = "Critical Habitat Area Overlapping with Protected Area (%)"
+    y = "Proportion of Critical Habitat Area Overlapping with Protected Area (%)"
   ) +
   
   theme_classic() +
@@ -470,7 +470,7 @@ species_overlap %>%
   labs(
     title = "Distribution of Critical Habitat Protection by Taxa",
     x = "Taxonomic Group",
-    y = "Critical Habitat Area Protected (%)"
+    y = "Proportion of Critical Habitat Area Protected (%)"
   ) +
   
   theme_classic()
@@ -515,14 +515,14 @@ stacked_plot <-
 perspeciesplot_commname <- perspeciesplot_commname +
   labs(tag = "A") +
   theme(
-    plot.tag = element_text(size = 18, face = "bold"),
+    plot.tag = element_text(size = 30, face = "bold"),
     plot.tag.position = c(0.9, 0.9)  # top-left
   )
 
 pertaxa_plot <- pertaxa_plot +
   labs(tag = "B") +
   theme(
-    plot.tag = element_text(size = 18, face = "bold"),
+    plot.tag = element_text(size = 30, face = "bold"),
     plot.tag.position = c(0.9, 0.9)
   )
 
@@ -531,7 +531,7 @@ pertaxa_plot <- pertaxa_plot +
 stacked_plot_commname <-   
   (perspeciesplot_commname + theme(plot.margin = margin(b = 0))) /
   (pertaxa_plot + theme(plot.margin = margin(t = 30))) +
-  plot_layout(heights = c(1.65, 1))  # adjust ratio as needed
+  plot_layout(heights = c(1.80, 1))  # adjust ratio as needed
 
 # ggsave("stacked_plot_commname.png", plot = stacked_plot_commname, width = 25, height = 30, dpi = 300)
 
