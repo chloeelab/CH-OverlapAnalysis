@@ -1,6 +1,6 @@
 # CH-OverlapAnalysis
 
-This repository hosts the R scripts and data used for the publication "Revealing a mismatch between protected areas and critical habitat of freshwater-dependent species at risk in Canada". 
+This repository hosts the R scripts and data used for the publication "Spatial overlap of protected areas and critical habitat of freshwater-dependent species at risk in Canada". 
 
 An interactive map that allows users to explore the distribution of critical habitat across Canada and identify areas where critical habitat overlaps with protected areas can be found at https://carleton-u.maps.arcgis.com/apps/instant/sidebar/index.html?appid=c1b5dfe7afbb48a895dfcea5bbe9a1d1. 
 
