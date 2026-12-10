@@ -50,7 +50,7 @@ It is important to recognize that not the entire CH polygon is necessarily CH. R
 
 ------------------------------------------------------------------------
 
-Corrigendum 
+# Corrigendum 
 
 Following publication, it was noticed that a few species listed as at-risk in the Critical Habitat for Aquatic Species at Risk—Canada dataset (Government of Canada; Fisheries and Oceans Canada, n.d.) were missing from the list of freshwater-dependent species in Canada published by Desforges et al. (2022). As this list was used to subset the critical habitat databases, these freshwater species were unintentionally omitted from the analysis. To correct this oversight, the analysis was repeated including the missing species. The code file, titled "Corrigendum.R", is now available on this repository. Although the addition of missing species does not change the overarching results, a correction was issued by the publishing journal to update the following. 
 - Figures updated to include missing species
